@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel - Interactive Landing Page</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+  <!-- NAVBAR START -->
+  <nav class="navbar navbar-expand-lg custom-navbar">
+
+    <div class="container">
+
+      <!-- LOGO -->
+      <a class="navbar-brand logo" href="#">
+        Travel<span>4</span>U
+      </a>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button
+        class="navbar-toggler custom-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- MENU -->
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+
+        <ul class="navbar-nav mx-auto text-center">
+
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">About Us</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Destinations</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Hotel</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+
+        </ul>
+
+        <!-- BUTTON -->
+        <a href="#" class="book-btn d-lg-inline-block mt-3 mt-lg-0">
+          Book Now
+        </a>
+
+      </div>
+    </div>
+  </nav>
+  <!-- NAVBAR END -->
+
+
+<!-------header-->
+<body>
+
+    <header class="hero-section" id="hero-bg">
+        <nav class="social-sidebar shadow">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </nav>
+
+        <div class="container hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-7 col-md-12 text-md-start text-center">
+                    <p class="script-font">Say yes</p>
+                    <h1 class="hero-title">TO YOUR <br>VACATION</h1>
+                    <p class="hero-description mx-md-0 mx-auto" style="color: aliceblue; font-weight: bold;">
+                        Explore the world's most beautiful hidden gems. Click the thumbnails to explore different vibes.
+                    </p>
+                    <button class="btn btn-teal">FIND OUT MORE</button>
+                </div>
+
+                <div class="col-lg-5 d-none d-lg-block">
+                    <div class="thumb-nav">
+                        <div class="thumb-box active" data-bg="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=300&q=80" alt="Beach">
+                        </div>
+                        <div class="thumb-box" data-bg="https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2024/01/04192610/Taj-Mahal.jpg">
+                            <img src="https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2024/01/04192610/Taj-Mahal.jpg" alt="Mountain">
+                        </div>
+                        <div class="thumb-box" data-bg="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1920&q=80">
+                            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=300&q=80" alt="Lake">
+                        </div>
+                        <div class="thumb-box" data-bg="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1920&q=80">
+                            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=300&q=80" alt="Resort">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="torn-divider"></div>
+<!-------header end-->
+ </header>
+
+<!----desination-->
+ <section class="booking-section">
+
+    <div class="container">
+
+      <div class="booking-form">
+
+        <form>
+
+          <div class="row g-4 align-items-center">
+
+            <!-- FROM -->
+            <div class="col-lg-4 col-md-6">
+
+              <div class="input-box">
+
+                <label>
+                  <i class="fa-solid fa-plane-departure"></i>
+                  From
+                </label>
+
+                <select class="form-select">
+                  <option selected>Select Place</option>
+                  <option>Chennai</option>
+                  <option>Delhi</option>
+                  <option>Mumbai</option>
+                  <option>Bangalore</option>
+                  <option>Dubai</option>
+                </select>
+
+              </div>
+            </div>
+
+            <!-- TO -->
+            <div class="col-lg-4 col-md-6">
+
+              <div class="input-box">
+
+                <label>
+                  <i class="fa-solid fa-plane-arrival"></i>
+                  To
+                </label>
+
+                <select class="form-select">
+                  <option selected>Select Destination</option>
+                  <option>Paris</option>
+                  <option>London</option>
+                  <option>Singapore</option>
+                  <option>Maldives</option>
+                  <option>Tokyo</option>
+                </select>
+
+              </div>
+            </div>
+
+            <!-- DATE -->
+            <div class="col-lg-2 col-md-6">
+
+              <div class="input-box">
+
+                <label>
+                  <i class="fa-solid fa-calendar-days"></i>
+                  Date
+                </label>
+
+                <input type="date" class="form-control">
+
+              </div>
+            </div>
+
+            <!-- BUTTON -->
+            <div class="col-lg-2 col-md-6">
+
+              <button type="submit" class="search-btn">
+                Search
+              </button>
+
+            </div>
+
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!------slideshow -->
+
+<div class="container my-5">
+      <h1 class="last">Gallery</h1>
+  <div class="gallery-wrapper">
+    
+    
+    <div class="gallery-item active" style="background-image: url('https://images.squarespace-cdn.com/content/v1/64ba44348b6a05559a816bc1/1690282971608-B4BD48EE7DOGJDWKOL52/A+Guide+to+Travel+Photography-152.jpg');">
+      <div class="content">
+        <h1>Paris</h1>
+        <p>City of love and lights</p>
+      </div>
+    </div>
+
+    <div class="gallery-item" style="background-image: url('https://media.istockphoto.com/id/2147497907/photo/young-woman-traveler-relaxing-and-enjoying-the-tropical-sea-while-traveling-for-summer.jpg?s=612x612&w=0&k=20&c=iY2aqFsXX9Hzq_KwAZhy3ug74z0y7KHxUc_msPHyKzU=');">
+        <div class="content">
+        <h1>Dubai</h1>
+        <p>Luxury shopping and desert adventures</p>
+      </div>
+    </div>
+    <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8dHJhdmVsfGVufDB8fDB8fHww');">
+        <div class="content">
+        <h1>Maldives</h1><p>Tropical paradise with crystal waters</p></div>
+    </div>
+    <div class="gallery-item" style="background-image: url('https://plus.unsplash.com/premium_photo-1661962660197-6c2430fb49a6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dHJhdmVsJTIwZGVzdGluYXRpb258ZW58MHx8MHx8fDA%3D');">
+<div class="content">
+        <h1>Tokyo</h1>
+      <p>Modern culture meets ancient traditions</p></div>
+    </div>
+    <div class="gallery-item" style="background-image: url('https://img.magnific.com/free-photo/blue-villa-beautiful-sea-hotel_1203-5316.jpg?semt=ais_hybrid&w=740&q=80');">
+<div class="content">
+        <h1>London</h1>
+      <p>Historic landmarks and vibrant streets</p></div>
+    </div>
+    <div class="gallery-item" style="background-image: url('https://images.pexels.com/photos/3278215/pexels-photo-3278215.jpeg');">
+<div class="content">
+        <h1>Bali</h1><p>Peaceful beaches and green landscapes</p></div>
+    </div>
+    <div class="gallery-item" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS0z5CPSnrhRtXuhLncQMtXmvcQF2b4DXX7A&s');">
+<div class="content">
+        <h1>New York</h1>
+      <p>The city that never sleeps</p></div>
+    </div>
+
+
+</div>
+
+<!-----form-->
+
+<div id="booking-widget-container" class="trip-booking-wrapper">
+    
+
+    <div class="widget-header">
+        <h1>Book My Trip</h1>
+        <p>Lacus fap s fusi aliquam facilisis elit</p>
+    </div>
+
+    <div class="booking-card">
+        <h2>Offers a quick and easy way to book tickets online</h2>
+
+        <form id="tripForm">
+            <div class="mode-selector">
+                <label class="mode-item">
+                    <input type="radio" name="tripMode" value="Flight"> Flight
+                </label>
+                <label class="mode-item">
+                    <input type="radio" name="tripMode" value="Train" checked> Train
+                </label>
+                <label class="mode-item">
+                    <input type="radio" name="tripMode" value="Bus"> Bus
+                </label>
+            </div>
+
+            <div class="form-grid">
+                <div class="span-all">
+                    <input type="text" id="custName" placeholder="Your Name" required>
+                </div>
+                <div class="span-all">
+                    <input type="date" id="travelDate" required>
+                </div>
+                <div>
+                    <select id="destCity" required>
+                        <option value="" disabled selected>Destination City</option>
+                        <option>New York</option>
+                        <option>London</option>
+                        <option>Paris</option>
+                        <option>Dubai</option>
+                    </select>
+                </div>
+                <div>
+                    <select id="travelClass" required>
+                        <option value="" disabled selected>select class</option>
+                        <option>Economy</option>
+                        <option>Business</option>
+                        <option>First Class</option>
+                    </select>
+                </div>
+                <div>
+                    <select id="adults" required>
+                        <option value="" disabled selected>Adults</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3+</option>
+                    </select>
+                </div>
+                <div>
+                    <select id="children" required>
+                        <option value="" disabled selected>Children</option>
+                        <option>0</option>
+                        <option>1</option>
+                        <option>2+</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+
+   
+</div>
+
+<!------contact form -->
+
+
+<section class="contact-section">
+  <div class="container">
+    <div class="row contact-box">
+
+      <!-- Contact Form -->
+      <div class="col-lg-6">
+        <div class="contact-form">
+          <h2>Contact Us</h2>
+
+          <form>
+            <input type="text" class="form-control" placeholder="Full Name" required>
+
+            <input type="email" class="form-control" placeholder="Email Address" required>
+
+            <input type="text" class="form-control" placeholder="Subject">
+
+            <textarea class="form-control" placeholder="Your Message"></textarea>
+
+            <button type="submit" class="btn-send">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Map Placeholder -->
+      <div class="col-lg-6 p-0">
+       
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62164.94697591286!2d80.220978!3d13.082680!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5266fc55555555%3A0x1234567890abcdef!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1715750000000!5m2!1sen!2sin"
+    width="100%"
+    height="100%"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-----footer-->
+
+
+ <!-- FOOTER SECTION -->
+<footer class="footer">
+  <div class="container">
+    
+    <!-- Logo -->
+    <div class="footer-box">
+      <h2 class="logo">Travel<span>4U</span></h2>
+      <p>
+        Explore beautiful destinations around the world with comfort,
+        adventure, and unforgettable memories.
+      </p>
+    </div>
+
+    <!-- Navigation -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="#"><i class="fas fa-user"></i> About Us</a></li>
+        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Destination</a></li>
+        <li><a href="#"><i class="fas fa-phone"></i> Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>Contact Info</h3>
+      <p><i class="fas fa-envelope"></i> travel4u@gmail.com</p>
+      <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-box">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Travel4U | All Rights Reserved</p>
+  </div>
+</footer>
+
+            
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

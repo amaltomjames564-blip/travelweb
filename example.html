@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Travel Hero Section</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+:root {
+    --teal-color: #00ced1;
+    --dark-overlay: rgba(0, 0, 0, 0.45);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+    background:#f5f5f5;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+
+    background:
+        linear-gradient(var(--dark-overlay), var(--dark-overlay)),
+        url('https://images.unsplash.com/photo-1506953244844-64c639932a80?auto=format&fit=crop&w=1920&q=80');
+
+    background-size: cover;
+    background-position: center;
+    transition: background-image 0.5s ease-in-out;
+
+    display:flex;
+    align-items:center;
+    padding:100px 0;
+}
+
+/* TYPOGRAPHY */
+
+.script-font {
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: white;
+    margin-bottom: -10px;
+}
+
+.hero-text h1{
+    font-size:4rem;
+    line-height:1.1;
+}
+
+.hero-text p{
+    max-width:550px;
+}
+
+/* BUTTON */
+
+.btn-teal {
+    background-color: var(--teal-color);
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    transition:0.3s;
+    font-weight:600;
+    letter-spacing: 1px;
+}
+
+.btn-teal:hover {
+    background-color: red;
+    border:2px solid white;
+    color: white;
+    font-weight: 700;
+    transform:translateY(-2px);
+}
+
+/* SOCIAL SIDEBAR */
+
+.social-sidebar {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 40, 45, 0.7);
+    display:flex;
+    flex-direction: column;
+    padding: 15px 10px;
+    border-radius: 0 10px 10px 0;
+    z-index: 10;
+}
+
+.social-sidebar a {
+    width:45px;
+    height:45px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color: white;
+    margin: 10px 5px;
+    font-size: 1.2rem;
+    border-radius:50%;
+    transition: 0.3s;
+    border:2px solid transparent;
+}
+
+.social-sidebar a:hover{
+    background:red;
+    border:2px solid white;
+    transform:scale(1.15);
+    color:white;
+}
+
+/* THUMBNAILS */
+
+.thumbnail-stack {
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    gap:12px;
+}
+
+.thumbnail-stack .thumb {
+    width: 220px;
+    height: 130px;
+    border-radius:12px;
+    overflow: hidden;
+    border: 3px solid transparent;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.thumbnail-stack .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.thumbnail-stack .thumb:hover{
+    transform:scale(1.05);
+}
+
+.thumbnail-stack .thumb.active {
+    border-color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* TORN EFFECT */
+
+.torn-edge {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    clip-path: polygon(
+        0% 100%, 100% 100%,
+        100% 30%, 85% 60%,
+        70% 20%, 50% 70%,
+        30% 10%, 15% 50%, 0% 20%
+    );
+}
+
+/* SEARCH SECTION */
+
+.search-section{
+    position:relative;
+    z-index:100;
+    margin-top:-60px;
+}
+
+.search-card {
+    border-radius: 16px;
+    background:white;
+}
+
+.form-control,
+.form-select{
+    height:50px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px){
+
+    .hero-section{
+        text-align:center;
+        padding:120px 20px;
+    }
+
+    .hero-text h1{
+        font-size:3rem;
+    }
+
+    .thumbnail-stack{
+        flex-direction:row;
+        justify-content:center;
+        flex-wrap:wrap;
+        margin-top:40px;
+    }
+
+    .thumbnail-stack .thumb{
+        width:160px;
+        height:100px;
+    }
+
+    .social-sidebar{
+        display:none !important;
+    }
+}
+
+@media (max-width:768px){
+
+    .script-font{
+        font-size:2.2rem;
+    }
+
+    .hero-text h1{
+        font-size:2.3rem;
+    }
+
+    .hero-text p{
+        font-size:0.95rem;
+    }
+
+    .search-section{
+        margin-top:20px;
+        padding:0 15px;
+    }
+
+    .thumbnail-stack .thumb{
+        width:140px;
+        height:90px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero-section" id="heroSection">
+
+    <!-- SOCIAL -->
+    <div class="social-sidebar d-none d-md-flex">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+
+    <div class="container">
+
+        <div class="row align-items-center gy-5">
+
+            <!-- LEFT TEXT -->
+            <div class="col-lg-6 text-white hero-text">
+
+                <h2 class="script-font">Say yes</h2>
+
+                <h1 class="fw-bold mb-4">
+                    TO YOUR VACATION
+                </h1>
+
+                <p class="mb-4 lead">
+                    Discover beautiful destinations, luxury hotels,
+                    and unforgettable adventures around the world.
+                </p>
+
+                <a href="#" class="btn btn-teal px-5 py-3">
+                    FIND OUT MORE
+                </a>
+
+            </div>
+
+            <!-- RIGHT IMAGES -->
+            <div class="col-lg-6">
+
+                <div class="thumbnail-stack">
+
+                    <div class="thumb active">
+                        <img src="/images/dino-reichmuth-A5rCN8626Ck-unsplash.jpg"></div>
+
+                    <div class="thumb">
+                        <img src="/images/luca-bravo-O453M2Liufs-unsplash.jpg">
+                    </div>
+
+                    <div class="thumb">
+                        <img src="/images/neom-eOWabmCNEdg-unsplash.jpg">
+                    </div>
+
+                    <div class="thumb">
+                        <img src="/images/pietro-de-grandi-T7K4aEPoGGk-unsplash.jpg">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="torn-edge"></div>
+
+</section>
+
+<!-- SEARCH SECTION -->
+
+<section class="search-section pb-5">
+
+    <div class="container">
+
+        <div class="search-card p-4 shadow">
+
+            <div class="row g-3 align-items-end">
+
+                <div class="col-md-3">
+                    <label class="form-label small text-muted">
+                        From
+                    </label>
+
+                    <select class="form-select border-0 bg-light">
+                        <option>Kuala Lumpur, Malaysia</option>
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label small text-muted">
+                        To
+                    </label>
+
+                    <select class="form-select border-0 bg-light">
+                        <option>Los Angeles, USA</option>
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label small text-muted">
+                        Date
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control border-0 bg-light"
+                        placeholder="22.7.2026 - 27.7.2026"
+                    >
+                </div>
+
+                <div class="col-md-3">
+                    <button class="btn btn-teal w-100 py-3">
+                        SEARCH
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+
+/* CHANGE COVER IMAGE WHEN CLICKING THUMBNAILS */
+
+const heroSection = document.getElementById("heroSection");
+const thumbs = document.querySelectorAll(".thumb");
+
+thumbs.forEach(thumb => {
+
+    thumb.addEventListener("click", () => {
+
+        // remove active class
+        thumbs.forEach(item => item.classList.remove("active"));
+
+        // add active class
+        thumb.classList.add("active");
+
+        // get image source
+        const imgSrc = thumb.querySelector("img").src;
+
+        // change hero background image
+        heroSection.style.backgroundImage =
+        `linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('${imgSrc}')`;
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

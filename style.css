@@ -1,0 +1,866 @@
+ 
+ /* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f5f5f5;
+}
+
+/* NAVBAR */
+.custom-navbar{
+    background:#000;
+    padding:18px 0;
+}
+
+/* LOGO */
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:#fff !important;
+}
+
+.logo span{
+    color:red;
+}
+
+/* NAV LINKS */
+.navbar-nav{
+    gap:25px;
+}
+
+.nav-link{
+    color:#fff !important;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s ease;
+}
+
+.nav-link:hover{
+    text-decoration: underline;
+}
+
+/* BOOK BUTTON */
+.book-btn{
+    text-decoration:none;
+    color:#fff;
+    border:2px solid #fff;
+    padding:10px 24px;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s ease;
+}
+
+.book-btn:hover{
+    background:red;
+    border-color:red;
+    color:#fff;
+    font-weight:700;
+}
+
+/* TOGGLER BUTTON */
+.custom-toggler{
+    border:2px solid #fff;
+}
+
+.custom-toggler:focus{
+    box-shadow:none;
+}
+
+/* WHITE TOGGLER ICON */
+.navbar-toggler-icon{
+    filter:invert(1);
+}
+
+/* MOBILE */
+@media(max-width:991px){
+
+    .navbar-nav{
+        gap:10px;
+        padding-top:20px;
+    }
+
+    .nav-link{
+        font-size:18px;
+    }
+
+    .book-btn{
+        display:inline-block;
+        margin-bottom:10px;
+    }
+
+}
+
+/* TABLET */
+@media(max-width:768px){
+
+    .logo{
+        font-size:28px;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media(max-width:576px){
+
+    .logo{
+        font-size:24px;
+    }
+
+    .book-btn{
+        padding:9px 20px;
+        font-size:14px;
+    }
+
+}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+/*menu start----*/
+ 
+ :root {
+    --primary-teal: #00ced1;
+    --dark-overlay: rgba(0, 0, 0, 0.4);
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* --- Hero Section & Background Transition --- */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    /* Default Background */
+    background: linear-gradient(var(--dark-overlay), var(--dark-overlay)), 
+                url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    transition: background-image 0.6s ease-in-out; /* Smooth swap */
+}
+
+/* --- Vertical Social Bar --- */
+.social-sidebar {
+    position: fixed; /* Stays fixed as you scroll */
+    left: 0;
+    top: 30%;
+    background: rgba(0, 45, 50, 0.85);
+    display: flex;
+    flex-direction: column; /* One below another */
+    padding: 15px 10px;
+    border-radius: 0 10px 10px 0;
+    z-index: 1000;
+}
+
+.social-sidebar a {
+    color: white;
+    margin: 12px 0;
+    font-size: 1.2rem;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.social-sidebar a:hover {
+    color: var(--primary-teal);
+    transform: translateX(5px); /* Pops out slightly */
+    background-color: #00ced1;
+}
+
+/* --- Typography --- */
+.script-font {
+    font-family: 'Pacifico', cursive;
+    color: white;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.hero-title {
+    color: white;
+    font-weight: 800;
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    text-transform: uppercase;
+}
+
+.btn-teal {
+    background-color: var(--primary-teal);
+    color: rgb(246, 246, 246);
+    border-radius: 0;
+    padding: 12px 35px;
+    font-weight: 700;
+}
+
+.btn-teal:hover{
+    background-color: rgb(21, 19, 19);
+    color: #f5f5f5;
+}
+
+/* --- Thumbnail Navigation --- */
+.thumb-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.thumb-box {
+    width: 140px;
+    height: 85px;
+    border: 2px solid rgba(255,255,255,0.3);
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease; /* Hover transition */
+}
+
+/* Hover Effect: Little bit bigger and brighter */
+.thumb-box:hover {
+    transform: scale(1.08);
+    border-color: var(--primary-teal);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    background-color: aqua;
+}
+
+.thumb-box.active {
+    border: 3px solid white;
+    transform: scale(1.1);
+}
+
+.thumb-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* --- Torn Edge --- */
+.torn-divider {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    clip-path: polygon(0% 100%, 100% 100%, 100% 40%, 85% 70%, 75% 30%, 60% 60%, 45% 20%, 30% 60%, 15% 40%, 0% 70%);
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 768px) {
+    .social-sidebar {
+        top: auto;
+        bottom: 20px;
+        left: 10px;
+        flex-direction: row; /* Becomes a horizontal bar on small screens */
+        border-radius: 10px;
+        padding: 5px 15px;
+    }
+    .social-sidebar a { margin: 0 10px; }
+}
+
+
+/* desination------------------------------------------- */
+
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f4f4;
+}
+
+/* SECTION */
+.booking-section{
+    padding:20px 20px;
+}
+
+/* FORM BOX */
+.booking-form{
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* LABEL */
+.input-box label{
+    display:block;
+    margin-bottom:10px;
+    font-size:15px;
+    font-weight:600;
+    color:#111;
+}
+
+/* ICON */
+.input-box i{
+    color:#007bff;
+    margin-right:8px;
+}
+
+/* INPUTS */
+.form-select,
+.form-control{
+    height:55px;
+    border-radius:12px;
+    border:1px solid #ccc;
+    font-size:15px;
+    padding:10px 15px;
+}
+
+.form-select:focus,
+.form-control:focus{
+    box-shadow:none;
+    border-color:#007bff;
+}
+
+/* BUTTON */
+.search-btn{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:12px;
+    background:#007bff;
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    margin-top:32px;
+    transition:0.3s ease;
+}
+
+.search-btn:hover{
+    background:#000;
+}
+
+
+.last{
+    text-align: center;
+    font-size: 3rem;
+    padding: 20px;
+    margin: 0;
+}
+
+/* TABLET */
+@media(max-width:991px){
+
+    .booking-form{
+        padding:30px;
+    }
+    .last{
+        font-size: 2.5rem;
+    }
+
+}
+
+/* MOBILE */
+@media(max-width:576px){
+
+    .booking-section{
+        padding:50px 15px;
+    }
+
+    .booking-form{
+        padding:20px;
+    }
+
+    .search-btn{
+        margin-top:10px;
+    }
+
+    .last{
+        font-size: 2rem;
+        padding: 15px;
+    }
+
+}
+
+.gallery-wrapper {
+  display: flex;
+  width: 100%;
+  height: 450px;
+  gap: 10px; /* Spacing between strips */
+}
+
+.gallery-item {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  cursor: pointer;
+  
+  /* The Magic Part: */
+  flex: 0.5;            /* Initial narrow width */
+  transition: flex 0.7s cubic-bezier(0.05, 0.6, 0.4, 0.9);
+  position: relative;
+  overflow: hidden;
+}
+
+/* When hovered (or active), the panel expands */
+.gallery-item:hover, 
+.gallery-item.active {
+  flex: 4;              /* Expands to take more space */
+}
+
+/* Content styling (The "Black & White" text) */
+.gallery-item .content {
+  position: absolute;
+  bottom: 20px;
+  left: 10px;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
+}
+
+.gallery-item .contents{
+    position: absolute;
+    height: 10px;
+}
+
+.gallery-item:hover .content,
+.gallery-item.active .content {
+  opacity: 1;
+}
+
+/* 1. MOBILE (Small devices, up to 575px) */
+@media (max-width: 575.98px) {
+  .gallery-wrapper {
+    flex-direction: column; /* Stack vertically */
+    height: 90vh;           /* Take up most of the screen height */
+  }
+
+  .gallery-item {
+    width: 100%;
+    flex: 1;                /* All items start equal and small */
+  }
+
+  .gallery-item:hover,
+  .gallery-item.active {
+    flex: 6;                /* Expand vertically on tap */
+  }
+}
+
+/* 2. TABLET & SMALL LAPTOPS (576px to 991px) */
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .gallery-wrapper {
+    flex-direction: row;    /* Back to horizontal */
+    height: 400px;
+  }
+
+  .gallery-item {
+    flex: 0.7;              /* Slightly wider strips for easier tapping */
+  }
+
+  .gallery-item:hover,
+  .gallery-item.active {
+    flex: 4;
+  }
+}
+
+/* 3. DESKTOP & LARGE DISPLAYS (992px and up) */
+@media (min-width: 992px) {
+  .gallery-wrapper {
+    flex-direction: row;
+    height: 550px;          /* Taller for bigger screens */
+    max-width: 1200px;
+    margin: 0 auto;         /* Keep it centered */
+  }
+
+  .gallery-item {
+    flex: 0.5;              /* Thin strips for a sleek look */
+  }
+
+  .gallery-item:hover,
+  .gallery-item.active {
+    flex: 5;                /* Massive expansion */
+  }
+}
+
+/*---------------------end------------------------*/
+
+/* Color Palette and Variables */
+/* Scoped styles to prevent interference with your other page elements */
+  .trip-booking-wrapper {
+            --primary-teal: #26a69a;
+            --overlay-dark: rgba(0, 0, 0, 0.75);
+            --input-bg: rgba(255, 255, 255, 0.95);
+            
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* Changed from center to flex-start to allow "space at the start" */
+            justify-content: flex-start; 
+            /* Added 80px padding to the top for that "start space" */
+            padding: 80px 20px 40px 20px; 
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=2070') no-repeat center center fixed;
+            background-size: cover;
+            margin-top: 40px;
+        }
+
+        .trip-booking-wrapper * {
+            box-sizing: border-box;
+        }
+
+        .trip-booking-wrapper .widget-header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px; /* Increased margin for more breathing room */
+        }
+
+        .trip-booking-wrapper .widget-header h1 {
+            font-size: clamp(1.8rem, 5vw, 3.5rem);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .trip-booking-wrapper .widget-header p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+
+        .trip-booking-wrapper .booking-card {
+            background-color: var(--overlay-dark);
+            padding: 40px;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 650px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+        }
+
+        .trip-booking-wrapper .booking-card h2 {
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 400;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .trip-booking-wrapper .mode-selector {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 30px;
+            color: white;
+        }
+
+        .trip-booking-wrapper .mode-item {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .trip-booking-wrapper .mode-item input {
+            margin-right: 10px;
+            accent-color: var(--primary-teal);
+        }
+
+        .trip-booking-wrapper .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .trip-booking-wrapper .span-all {
+            grid-column: span 2;
+        }
+
+        .trip-booking-wrapper input, 
+        .trip-booking-wrapper select {
+            width: 100%;
+            padding: 14px 20px;
+            border-radius: 30px;
+            border: none;
+            background: var(--input-bg);
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .trip-booking-wrapper .submit-btn {
+            background-color: var(--primary-teal);
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 30px;
+            width: 100%;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 25px;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        .trip-booking-wrapper .submit-btn:hover {
+            background-color: #1f8a80;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 500px) {
+            .trip-booking-wrapper {
+                padding-top: 40px; /* Smaller space for mobile screens */
+            }
+            .trip-booking-wrapper .form-grid {
+                grid-template-columns: 1fr;
+            }
+            .trip-booking-wrapper .span-all {
+                grid-column: span 1;
+            }
+        }     
+
+/*-----contact form---*/
+
+ body{
+      font-family: Arial, sans-serif;
+      background:#f4f4f4;
+    }
+
+    .contact-section{
+      padding:70px 20px;
+    }
+
+    .contact-box{
+      background:#fff;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .contact-form{
+      padding:40px;
+    }
+
+    .contact-form h2{
+      font-weight:bold;
+      margin-bottom:25px;
+    }
+
+    .form-control{
+      height:50px;
+      border-radius:10px;
+      margin-bottom:20px;
+      border:1px solid #ccc;
+    }
+
+    textarea.form-control{
+      height:140px;
+      resize:none;
+    }
+
+    .btn-send{
+      background:#0d6efd;
+      color:#fff;
+      border:none;
+      padding:12px 30px;
+      border-radius:10px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn-send:hover{
+      background:#000;
+      color:#fff;
+    }
+
+    .map-placeholder{
+      position:relative;
+      height:100%;
+      min-height:500px;
+      background:url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5ce?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+    }
+
+    .map-overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.45);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+    }
+
+    .map-overlay i{
+      font-size:60px;
+      margin-bottom:20px;
+      color:#0d6efd;
+    }
+
+    .map-overlay h3{
+      font-weight:bold;
+      margin-bottom:10px;
+    }
+
+
+
+
+
+    @media(max-width:991px){
+
+      .map-placeholder{
+        min-height:300px;
+      }
+
+      .contact-form{
+        padding:30px;
+      }
+    }
+
+    /*-----footer----*/
+
+    /* FOOTER */
+.footer{
+  background:#111;
+  color:#fff;
+  padding:60px 8% 20px;
+  font-family:'Poppins',sans-serif;
+}
+
+.footer .container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:40px;
+}
+
+.footer-box h3{
+  font-size:22px;
+  margin-bottom:20px;
+  position:relative;
+}
+
+.footer-box h3::after{
+  content:'';
+  width:50px;
+  height:3px;
+  background:#ff3b3f;
+  position:absolute;
+  left:0;
+  bottom:-8px;
+  border-radius:10px;
+}
+
+.logo{
+  font-size:32px;
+  font-weight:700;
+  margin-bottom:15px;
+}
+
+.logo span{
+  color:#ff3b3f;
+}
+
+.footer-box p{
+  color:#ccc;
+  line-height:1.8;
+  font-size:15px;
+}
+
+.footer-box ul{
+  list-style:none;
+}
+
+.footer-box ul li{
+  margin:14px 0;
+}
+
+.footer-box ul li a{
+  color:#ccc;
+  text-decoration:none;
+  transition:0.3s;
+  font-size:16px;
+}
+
+.footer-box ul li a i{
+  margin-right:8px;
+  color:#ff3b3f;
+}
+
+.footer-box ul li a:hover{
+  color:#ff3b3f;
+  padding-left:5px;
+}
+
+.footer-box p i{
+  color:#ff3b3f;
+  margin-right:10px;
+}
+
+/* SOCIAL ICONS */
+.social-icons{
+  display:flex;
+  gap:15px;
+  margin-top:20px;
+}
+
+.social-icons a{
+  width:45px;
+  height:45px;
+  background:#222;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  color:#fff;
+  font-size:18px;
+  transition:0.4s;
+  text-decoration:none;
+}
+
+.social-icons a:hover{
+  background:#ff3b3f;
+  transform:translateY(-5px);
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom{
+  text-align:center;
+  border-top:1px solid rgba(255,255,255,0.1);
+  margin-top:40px;
+  padding-top:20px;
+}
+
+.footer-bottom p{
+  color:#aaa;
+  font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+  .footer{
+    text-align:center;
+  }
+
+  .footer-box h3::after{
+    left:50%;
+    transform:translateX(-50%);
+  }
+
+  .social-icons{
+    justify-content:center;
+  }
+
+}
